@@ -1,0 +1,6 @@
+[35mapp.py[m[36m:[m[32m15[m[36m:[mapp.secret_key = os.environ.get("[1;31mSECRET_KEY[m", "dev-only-change-me")
+[35mapp.py[m[36m:[m[32m19[m[36m:[m[1;31mOPENAI_API_KEY[m = os.environ.get("[1;31mOPENAI_API_KEY[m", "").strip()
+[35mapp.py[m[36m:[m[32m22[m[36m:[mif [1;31mOPENAI_API_KEY[m:
+[35mapp.py[m[36m:[m[32m23[m[36m:[m    openai.api_key = [1;31mOPENAI_API_KEY[m
+[35mapp.py[m[36m:[m[32m35[m[36m:[m[1;31mEMAIL_PASSWORD[m = os.environ.get("[1;31mEMAIL_PASSWORD[m", "")
+[35mapp.py[m[36m:[m[32m55[m[36m:[m        server.login(EMAIL_USER, [1;31mEMAIL_PASSWORD[m)

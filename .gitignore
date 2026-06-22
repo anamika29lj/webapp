@@ -1,0 +1,78 @@
+# Secrets / environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# Flask / runtime
+instance/
+*.log
+logs/
+
+# DB / local data
+database/*.db
+*.sqlite3
+*.db
+
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Beanstalk / deploy
+.elasticbeanstalk/
+
+# Caches
+.Cache/
+Cache/
+CachedConfigurations/
+CachedData/
+CachedProfilesData/
+Code Cache/
+DawnGraphiteCache/
+DawnWebGPUCache/
+GPUCache/
+SharedStorage/
+Shared Dictionary/
+
+# Others
+START.*
+start_server.*
+
+# Browser / VS Code local data accidentally copied
+Backups/
+Crashpad/
+DIPS
+Local State
+Local Storage/
+Network/
+Preferences
+Service Worker/
+Session Storage/
+User/
+WebStorage/
+~/
+
+# Blackbox / Copilot generated files
+OPENAI_SETUP.md
+TODO.md
+
+# Node
+node_modules/
+
+
